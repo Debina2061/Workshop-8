@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/Solution Items/">
+    <File Path=".gitignore" />
+  </Folder>
+  <Project Path="Workshop 8/Workshop 8.csproj">
+    <Deploy Solution="Debug|*" />
+  </Project>
+</Solution>
